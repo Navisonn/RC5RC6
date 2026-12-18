@@ -1,0 +1,7 @@
+/data/
+/restored*.txt
+*.exe
+
+/input.txt
+.env
+*.log
